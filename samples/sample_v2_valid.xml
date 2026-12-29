@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CPR:eCPR xmlns:CPR="https://www.dir.ca.gov/Public-Works/CPR/eCPR-v2.xsd">
+  <CPR:version>2.0</CPR:version>
+  <CPR:contractorInfo>
+    <CPR:contractorName>Summit Mechanical LLC</CPR:contractorName>
+    <CPR:contractorPWCR>1000482910</CPR:contractorPWCR>
+  </CPR:contractorInfo>
+  <CPR:payrollInfo>
+    <CPR:statementOfNP>false</CPR:statementOfNP>
+    <CPR:payrollEmployees>
+      <CPR:employee>
+        <CPR:firstName>Jordan</CPR:firstName>
+        <CPR:lastName>Rivera</CPR:lastName>
+        <CPR:craft name="Sheet Metal Worker" />
+        <CPR:deductions>
+          <CPR:federalTax>210.00</CPR:federalTax>
+          <CPR:stateTax>85.50</CPR:stateTax>
+          <CPR:totalDeductions>295.50</CPR:totalDeductions>
+        </CPR:deductions>
+      </CPR:employee>
+    </CPR:payrollEmployees>
+  </CPR:payrollInfo>
+</CPR:eCPR>

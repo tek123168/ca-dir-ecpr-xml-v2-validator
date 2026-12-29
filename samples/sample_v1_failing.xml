@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CPR:eCPR xmlns:CPR="https://www.dir.ca.gov/Public-Works/CPR/eCPR-v1.xsd">
+  <CPR:contractorInfo>
+    <CPR:contractorName>Summit Mechanical LLC</CPR:contractorName>
+    <CPR:contractorPWCR>NA</CPR:contractorPWCR>
+    <CPR:contractorLicense>1048291</CPR:contractorLicense>
+    <CPR:fein>94-3810294</CPR:fein>
+  </CPR:contractorInfo>
+  <CPR:payrollInfo>
+    <CPR:statementOfNP>false</CPR:statementOfNP>
+    <CPR:payrollEmployees>
+      <CPR:employee>
+        <CPR:name>Jordan Rivera</CPR:name>
+        <CPR:craft name="" />
+      </CPR:employee>
+    </CPR:payrollEmployees>
+  </CPR:payrollInfo>
+</CPR:eCPR>
